@@ -1,0 +1,10 @@
+.vs/ 
+bin/ 
+obj/ 
+node_modules/ 
+*.log 
+.env 
+appsettings.Development.json 
+publish/ 
+tmp/ 
+temp/ 
